@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_o0nG8P__EfCwcaS1LhCs3Q" name="Sequence Diagram">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_o4x1QP__EfCwcaS1LhCs3Q">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_o4ZawP__EfCwcaS1LhCs3Q" name="Interaction1">
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_yo1aEP__EfCwcaS1LhCs3Q" name="Student" coveredBy="_ZCL6kAAAEfGwcaS1LhCs3Q __BN2kAAAEfGwcaS1LhCs3Q __BrJkAAAEfGwcaS1LhCs3Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_FXB-kAAAEfGwcaS1LhCs3Q" name="UI" coveredBy="_ZCMhoAAAEfGwcaS1LhCs3Q __BOdoAAAEfGwcaS1LhCs3Q _i27LEAAAEfGwcaS1LhCs3Q __BqigAAAEfGwcaS1LhCs3Q _DTdu4AABEfGwcaS1LhCs3Q _DT-FMAABEfGwcaS1LhCs3Q __BmREAAAEfGwcaS1LhCs3Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_IZtscAAAEfGwcaS1LhCs3Q" name="EventService" coveredBy="_G7ovcAABEfGwcaS1LhCs3Q _i27yIAAAEfGwcaS1LhCs3Q _G8NXMAABEfGwcaS1LhCs3Q _DTeV8AABEfGwcaS1LhCs3Q _DT9eIAABEfGwcaS1LhCs3Q _DT4loAABEfGwcaS1LhCs3Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_KiO4IAAAEfGwcaS1LhCs3Q" name="Lifeline4" coveredBy="_G7pWgAABEfGwcaS1LhCs3Q _G8MwIAABEfGwcaS1LhCs3Q _G8IesAABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_G7ovcAABEfGwcaS1LhCs3Q" name="Message23SendEvent" covered="_IZtscAAAEfGwcaS1LhCs3Q" message="_G7nhUAABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_G7pWgAABEfGwcaS1LhCs3Q" name="Message23ReceiveEvent" covered="_KiO4IAAAEfGwcaS1LhCs3Q" message="_G7nhUAABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_G8IesAABEfGwcaS1LhCs3Q" name="BehaviorExecutionSpecification26" covered="_KiO4IAAAEfGwcaS1LhCs3Q" finish="_G8MwIAABEfGwcaS1LhCs3Q" start="_G7pWgAABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZCL6kAAAEfGwcaS1LhCs3Q" name="Message5SendEvent" covered="_yo1aEP__EfCwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__BN2kAAAEfGwcaS1LhCs3Q" name="Message9SendEvent" covered="_yo1aEP__EfCwcaS1LhCs3Q" message="__BMocAAAEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZCMhoAAAEfGwcaS1LhCs3Q" name="Message5ReceiveEvent" covered="_FXB-kAAAEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__BOdoAAAEfGwcaS1LhCs3Q" name="Message9ReceiveEvent" covered="_FXB-kAAAEfGwcaS1LhCs3Q" message="__BMocAAAEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="__BmREAAAEfGwcaS1LhCs3Q" name="BehaviorExecutionSpecification12" covered="_FXB-kAAAEfGwcaS1LhCs3Q" finish="__BqigAAAEfGwcaS1LhCs3Q" start="__BOdoAAAEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_i27LEAAAEfGwcaS1LhCs3Q" name="Message8SendEvent" covered="_FXB-kAAAEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_i27yIAAAEfGwcaS1LhCs3Q" name="Message8ReceiveEvent" covered="_IZtscAAAEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_G8MwIAABEfGwcaS1LhCs3Q" name="Message28SendEvent" covered="_KiO4IAAAEfGwcaS1LhCs3Q" message="_G8LiAAABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_G8NXMAABEfGwcaS1LhCs3Q" name="Message28ReceiveEvent" covered="_IZtscAAAEfGwcaS1LhCs3Q" message="_G8LiAAABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__BqigAAAEfGwcaS1LhCs3Q" name="Message14SendEvent" covered="_FXB-kAAAEfGwcaS1LhCs3Q" message="__BpUYAAAEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__BrJkAAAEfGwcaS1LhCs3Q" name="Message14ReceiveEvent" covered="_yo1aEP__EfCwcaS1LhCs3Q" message="__BpUYAAAEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_DTdu4AABEfGwcaS1LhCs3Q" name="Message16SendEvent" covered="_FXB-kAAAEfGwcaS1LhCs3Q" message="_DTcgwAABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_DTeV8AABEfGwcaS1LhCs3Q" name="Message16ReceiveEvent" covered="_IZtscAAAEfGwcaS1LhCs3Q" message="_DTcgwAABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_DT4loAABEfGwcaS1LhCs3Q" name="BehaviorExecutionSpecification19" covered="_IZtscAAAEfGwcaS1LhCs3Q" finish="_DT9eIAABEfGwcaS1LhCs3Q" start="_DTeV8AABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_DT9eIAABEfGwcaS1LhCs3Q" name="Message21SendEvent" covered="_IZtscAAAEfGwcaS1LhCs3Q" message="_DT8QAAABEfGwcaS1LhCs3Q"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_DT-FMAABEfGwcaS1LhCs3Q" name="Message21ReceiveEvent" covered="_FXB-kAAAEfGwcaS1LhCs3Q" message="_DT8QAAABEfGwcaS1LhCs3Q"/>
+    <message xmi:type="uml:Message" xmi:id="__BMocAAAEfGwcaS1LhCs3Q" name="request registration&#xA;" receiveEvent="__BOdoAAAEfGwcaS1LhCs3Q" sendEvent="__BN2kAAAEfGwcaS1LhCs3Q"/>
+    <message xmi:type="uml:Message" xmi:id="__BpUYAAAEfGwcaS1LhCs3Q" name="success" messageSort="reply" receiveEvent="__BrJkAAAEfGwcaS1LhCs3Q" sendEvent="__BqigAAAEfGwcaS1LhCs3Q"/>
+    <message xmi:type="uml:Message" xmi:id="_DTcgwAABEfGwcaS1LhCs3Q" name="check event&#xA;" receiveEvent="_DTeV8AABEfGwcaS1LhCs3Q" sendEvent="_DTdu4AABEfGwcaS1LhCs3Q"/>
+    <message xmi:type="uml:Message" xmi:id="_DT8QAAABEfGwcaS1LhCs3Q" name="confirm" messageSort="reply" receiveEvent="_DT-FMAABEfGwcaS1LhCs3Q" sendEvent="_DT9eIAABEfGwcaS1LhCs3Q"/>
+    <message xmi:type="uml:Message" xmi:id="_G7nhUAABEfGwcaS1LhCs3Q" name="verify seats&#xA; " receiveEvent="_G7pWgAABEfGwcaS1LhCs3Q" sendEvent="_G7ovcAABEfGwcaS1LhCs3Q"/>
+    <message xmi:type="uml:Message" xmi:id="_G8LiAAABEfGwcaS1LhCs3Q" name="OK" messageSort="reply" receiveEvent="_G8NXMAABEfGwcaS1LhCs3Q" sendEvent="_G8MwIAABEfGwcaS1LhCs3Q"/>
+  </packagedElement>
+</uml:Model>

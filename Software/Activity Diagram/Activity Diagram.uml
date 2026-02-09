@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_mGIyUP-uEfCR0oDP0NT7QQ" name="Activity Diagram">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_mKr7IP-uEfCR0oDP0NT7QQ">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_sycSQP-uEfCR0oDP0NT7QQ" name="Activity2" node="_w-RZgP-uEfCR0oDP0NT7QQ _1hK88P-uEfCR0oDP0NT7QQ _TvJXcP-vEfCR0oDP0NT7QQ _XIhHAP-vEfCR0oDP0NT7QQ _HE5AcP-xEfCR0oDP0NT7QQ">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_wpJooP-vEfCR0oDP0NT7QQ" name="Student selects event" target="_1hK88P-uEfCR0oDP0NT7QQ" source="_w-RZgP-uEfCR0oDP0NT7QQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_SrqrwP-wEfCR0oDP0NT7QQ" name="Seats available?- Yes" target="_TvJXcP-vEfCR0oDP0NT7QQ" source="_1hUG4P-uEfCR0oDP0NT7QQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_P6HUsP-xEfCR0oDP0NT7QQ" name="Seats available? - No" target="_HE5AcP-xEfCR0oDP0NT7QQ" source="_1hUG4P-uEfCR0oDP0NT7QQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_YFrA4P-xEfCR0oDP0NT7QQ" target="_TvJXcP-vEfCR0oDP0NT7QQ" source="_XIhHAP-vEfCR0oDP0NT7QQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_axKWwP-xEfCR0oDP0NT7QQ" target="_XIhHAP-vEfCR0oDP0NT7QQ" source="_HE5AcP-xEfCR0oDP0NT7QQ"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_w-RZgP-uEfCR0oDP0NT7QQ" name="InitialNode1" outgoing="_wpJooP-vEfCR0oDP0NT7QQ"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_1hK88P-uEfCR0oDP0NT7QQ" name="Checking Availability" incoming="_wpJooP-vEfCR0oDP0NT7QQ">
+      <handler xmi:type="uml:ExceptionHandler" xmi:id="_hlc_8P-vEfCR0oDP0NT7QQ"/>
+      <result xmi:type="uml:OutputPin" xmi:id="_1hUG4P-uEfCR0oDP0NT7QQ" name="Result" outgoing="_SrqrwP-wEfCR0oDP0NT7QQ _P6HUsP-xEfCR0oDP0NT7QQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1hUG4f-uEfCR0oDP0NT7QQ" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1hUG4v-uEfCR0oDP0NT7QQ" value="1"/>
+      </result>
+    </node>
+    <node xmi:type="uml:DecisionNode" xmi:id="_TvJXcP-vEfCR0oDP0NT7QQ" name="Register" incoming="_SrqrwP-wEfCR0oDP0NT7QQ _YFrA4P-xEfCR0oDP0NT7QQ"/>
+    <node xmi:type="uml:FlowFinalNode" xmi:id="_XIhHAP-vEfCR0oDP0NT7QQ" name="End" incoming="_axKWwP-xEfCR0oDP0NT7QQ" outgoing="_YFrA4P-xEfCR0oDP0NT7QQ"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_HE5AcP-xEfCR0oDP0NT7QQ" name="Show full message" incoming="_P6HUsP-xEfCR0oDP0NT7QQ" outgoing="_axKWwP-xEfCR0oDP0NT7QQ"/>
+  </packagedElement>
+</uml:Model>

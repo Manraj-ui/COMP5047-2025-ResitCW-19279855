@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_0NX2YP84EfCEPJ9c39DCHw" name="Use Case Diagram">
+  <ownedComment xmi:type="uml:Comment" xmi:id="_L_8MUP88EfCEPJ9c39DCHw"/>
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_0bntwP84EfCEPJ9c39DCHw">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_we6yMP85EfCEPJ9c39DCHw" name="Student"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_yQLUcP85EfCEPJ9c39DCHw" name="Register Account"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_GC40gP87EfCEPJ9c39DCHw" name="Join Society"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_Hy7OwP87EfCEPJ9c39DCHw" name="Register Event"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_O55RcP87EfCEPJ9c39DCHw" name="View Events"/>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="_Spl2UP87EfCEPJ9c39DCHw" name="Receive Notifications"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ak9xcP87EfCEPJ9c39DCHw" memberEnd="_alANsP87EfCEPJ9c39DCHw _alDRAP87EfCEPJ9c39DCHw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ak-_kP87EfCEPJ9c39DCHw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ak_moP87EfCEPJ9c39DCHw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <name xsi:nil="true"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_alANsP87EfCEPJ9c39DCHw" name="register account" type="_yQLUcP85EfCEPJ9c39DCHw" association="_ak9xcP87EfCEPJ9c39DCHw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_alDRAP87EfCEPJ9c39DCHw" name="student" type="_we6yMP85EfCEPJ9c39DCHw" association="_ak9xcP87EfCEPJ9c39DCHw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_dmGnMP87EfCEPJ9c39DCHw" memberEnd="_dmHOQv87EfCEPJ9c39DCHw _dmHOQ_87EfCEPJ9c39DCHw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_dmHOQP87EfCEPJ9c39DCHw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_dmHOQf87EfCEPJ9c39DCHw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <name xsi:nil="true"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_dmHOQv87EfCEPJ9c39DCHw" name="join society" type="_GC40gP87EfCEPJ9c39DCHw" association="_dmGnMP87EfCEPJ9c39DCHw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_dmHOQ_87EfCEPJ9c39DCHw" name="student" type="_we6yMP85EfCEPJ9c39DCHw" association="_dmGnMP87EfCEPJ9c39DCHw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_hPQfMP87EfCEPJ9c39DCHw" memberEnd="_hPRGQv87EfCEPJ9c39DCHw _hPRGQ_87EfCEPJ9c39DCHw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_hPRGQP87EfCEPJ9c39DCHw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_hPRGQf87EfCEPJ9c39DCHw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <name xsi:nil="true"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_hPRGQv87EfCEPJ9c39DCHw" name="register event" type="_Hy7OwP87EfCEPJ9c39DCHw" association="_hPQfMP87EfCEPJ9c39DCHw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_hPRGQ_87EfCEPJ9c39DCHw" name="student" type="_we6yMP85EfCEPJ9c39DCHw" association="_hPQfMP87EfCEPJ9c39DCHw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_kCxvsP87EfCEPJ9c39DCHw" memberEnd="_kCxvs_87EfCEPJ9c39DCHw _kCxvtP87EfCEPJ9c39DCHw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kCxvsf87EfCEPJ9c39DCHw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_kCxvsv87EfCEPJ9c39DCHw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <name xsi:nil="true"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_kCxvs_87EfCEPJ9c39DCHw" name="view events" type="_O55RcP87EfCEPJ9c39DCHw" association="_kCxvsP87EfCEPJ9c39DCHw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_kCxvtP87EfCEPJ9c39DCHw" name="student" type="_we6yMP85EfCEPJ9c39DCHw" association="_kCxvsP87EfCEPJ9c39DCHw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_laDrsP87EfCEPJ9c39DCHw" memberEnd="_laESwv87EfCEPJ9c39DCHw _laESw_87EfCEPJ9c39DCHw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_laESwP87EfCEPJ9c39DCHw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_laESwf87EfCEPJ9c39DCHw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <name xsi:nil="true"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_laESwv87EfCEPJ9c39DCHw" name="receive notifications" type="_Spl2UP87EfCEPJ9c39DCHw" association="_laDrsP87EfCEPJ9c39DCHw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_laESw_87EfCEPJ9c39DCHw" name="student" type="_we6yMP85EfCEPJ9c39DCHw" association="_laDrsP87EfCEPJ9c39DCHw"/>
+  </packagedElement>
+</uml:Model>

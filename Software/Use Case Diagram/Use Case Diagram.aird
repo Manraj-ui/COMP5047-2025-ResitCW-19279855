@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_zsnSsP84EfCEPJ9c39DCHw" selectedViews="_0NzUMP84EfCEPJ9c39DCHw _0OhF4P84EfCEPJ9c39DCHw _0OzZwP84EfCEPJ9c39DCHw _0PIJ4P84EfCEPJ9c39DCHw _0QJdkP84EfCEPJ9c39DCHw _0QWR4P84EfCEPJ9c39DCHw _0Q988P84EfCEPJ9c39DCHw _0RQ34P84EfCEPJ9c39DCHw _0Rb3AP84EfCEPJ9c39DCHw _0Rtj0P84EfCEPJ9c39DCHw _0R6YIP84EfCEPJ9c39DCHw" version="15.4.1.202403191723">
+    <semanticResources>Use%20Case%20Diagram.uml</semanticResources>
+    <semanticResources>pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml</semanticResources>
+    <semanticResources>pathmap://UML_PROFILES/Ecore.profile.uml</semanticResources>
+    <semanticResources>pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml</semanticResources>
+    <semanticResources>pathmap://UML_PROFILES/Standard.profile.uml</semanticResources>
+    <semanticResources>pathmap://UML_METAMODELS/UML.metamodel.uml</semanticResources>
+    <semanticResources>pathmap://UML_METAMODELS/Ecore.metamodel.uml</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0NzUMP84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.statemachine/description/papyrus_statemachine.odesign#//@ownedViewpoints[name='StateMachineDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0OhF4P84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.activity/description/papyrus_activity.odesign#//@ownedViewpoints[name='ActivityDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0OzZwP84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.communication/description/papyrus_communication.odesign#//@ownedViewpoints[name='CommunicationDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0PIJ4P84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.compositestructure/description/papyrus_compositestructure.odesign#//@ownedViewpoints[name='CompositeStructureDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0QJdkP84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.pkg/description/papyrus_package.odesign#//@ownedViewpoints[name='PackageDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0QWR4P84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.component/description/papyrus_component.odesign#//@ownedViewpoints[name='ComponentDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0Q988P84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.properties.uml/description/umlProperties.odesign#//@ownedViewpoints[name='UmlProperties']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0RQ34P84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_0XwhcP84EfCEPJ9c39DCHw" name="New Use Case Diagram" repPath="#_0XhQ4P84EfCEPJ9c39DCHw" changeId="1769929441693">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']"/>
+        <target xmi:type="uml:Model" href="Use%20Case%20Diagram.uml#_0NX2YP84EfCEPJ9c39DCHw"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0Rb3AP84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.deployment/description/papyrus_deployment.odesign#//@ownedViewpoints[name='DeploymentDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0Rtj0P84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_0R6YIP84EfCEPJ9c39DCHw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']"/>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_0XhQ4P84EfCEPJ9c39DCHw" synchronized="false">
+    <eAnnotations xmi:type="description:DAnnotation" uid="_0ZVOwP84EfCEPJ9c39DCHw" source="Papyrus-SiriusDiagram">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_0ZV10P84EfCEPJ9c39DCHw" key="Papyrus-SiriusDiagram-ImplementationId" value="org.eclipse.papyrus.sirius.uml.diagram.usecase"/>
+    </eAnnotations>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_0YSF4P84EfCEPJ9c39DCHw" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_0YSF4f84EfCEPJ9c39DCHw" type="Sirius" element="_0XhQ4P84EfCEPJ9c39DCHw" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_wfhPIP85EfCEPJ9c39DCHw" type="2001" element="_wfFxUP85EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_wfqZEP85EfCEPJ9c39DCHw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_wfqZEf85EfCEPJ9c39DCHw" x="40" y="-18"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_wh_UUP85EfCEPJ9c39DCHw" type="3005" element="_wfOUMP85EfCEPJ9c39DCHw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_wh_UUf85EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wh_UUv85EfCEPJ9c39DCHw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_wfhPIf85EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wfhPIv85EfCEPJ9c39DCHw" x="340" y="125" width="166" height="116"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_yQbMEP85EfCEPJ9c39DCHw" type="2001" element="_yQL7gP85EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_yQcaMP85EfCEPJ9c39DCHw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_yQcaMf85EfCEPJ9c39DCHw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_yQ5tMP85EfCEPJ9c39DCHw" type="3005" element="_yQNJoP85EfCEPJ9c39DCHw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_yQ5tMf85EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_yQ5tMv85EfCEPJ9c39DCHw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_yQbzIP85EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_yQbzIf85EfCEPJ9c39DCHw" x="540" y="15" width="119" height="76"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_GC-UEP87EfCEPJ9c39DCHw" type="2001" element="_GC5bkP87EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_GC-7IP87EfCEPJ9c39DCHw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_GC-7If87EfCEPJ9c39DCHw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_GDFBwP87EfCEPJ9c39DCHw" type="3005" element="_GC6CoP87EfCEPJ9c39DCHw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_GDFBwf87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GDFBwv87EfCEPJ9c39DCHw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_GC-UEf87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GC-UEv87EfCEPJ9c39DCHw" x="650" y="100" width="121" height="91"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_HzAuUP87EfCEPJ9c39DCHw" type="2001" element="_Hy710P87EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_HzBVYP87EfCEPJ9c39DCHw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_HzBVYf87EfCEPJ9c39DCHw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_HzJ4QP87EfCEPJ9c39DCHw" type="3005" element="_Hy8c4P87EfCEPJ9c39DCHw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_HzJ4Qf87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HzJ4Qv87EfCEPJ9c39DCHw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_HzAuUf87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HzAuUv87EfCEPJ9c39DCHw" x="630" y="210" width="126" height="86"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_O5-xAP87EfCEPJ9c39DCHw" type="2001" element="_O554gP87EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_O5_YEP87EfCEPJ9c39DCHw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_O5_YEf87EfCEPJ9c39DCHw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_O6E3oP87EfCEPJ9c39DCHw" type="3005" element="_O56fkP87EfCEPJ9c39DCHw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_O6E3of87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O6E3ov87EfCEPJ9c39DCHw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_O5-xAf87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O5-xAv87EfCEPJ9c39DCHw" x="160" y="50" width="144" height="106"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_Spqu0P87EfCEPJ9c39DCHw" type="2001" element="_SpmdYP87EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_SprV4P87EfCEPJ9c39DCHw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_SprV4f87EfCEPJ9c39DCHw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_SpwOYP87EfCEPJ9c39DCHw" type="3005" element="_SpnEcP87EfCEPJ9c39DCHw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_SpwOYf87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SpwOYv87EfCEPJ9c39DCHw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_Spqu0f87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Spqu0v87EfCEPJ9c39DCHw" x="150" y="190" width="146" height="102"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_MAF9UP88EfCEPJ9c39DCHw" type="2001" element="_L_9acP88EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_MAF9U_88EfCEPJ9c39DCHw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_MAF9VP88EfCEPJ9c39DCHw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MAHLcP88EfCEPJ9c39DCHw" type="3013" element="_L__PoP88EfCEPJ9c39DCHw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_MAHLcf88EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MAHLcv88EfCEPJ9c39DCHw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_MAF9Uf88EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MAF9Uv88EfCEPJ9c39DCHw" x="856" y="365" width="90" height="90"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_0YSF4v84EfCEPJ9c39DCHw"/>
+        <edges xmi:type="notation:Edge" xmi:id="_alnRsP87EfCEPJ9c39DCHw" type="4001" element="_alOQIP87EfCEPJ9c39DCHw" source="_wfhPIP85EfCEPJ9c39DCHw" target="_yQbMEP85EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_alof0P87EfCEPJ9c39DCHw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_alof0f87EfCEPJ9c39DCHw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_alrjIP87EfCEPJ9c39DCHw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_alrjIf87EfCEPJ9c39DCHw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_alsKMP87EfCEPJ9c39DCHw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_alsKMf87EfCEPJ9c39DCHw" x="34" y="70"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_alnRsf87EfCEPJ9c39DCHw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_alnRsv87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_alnRs_87EfCEPJ9c39DCHw" points="[0, 0, -34, 140]$[34, -140, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_alumcP87EfCEPJ9c39DCHw" id="(1.0,0.646551724137931)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_alumcf87EfCEPJ9c39DCHw" id="(0.0,0.5921052631578947)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_dmPKEP87EfCEPJ9c39DCHw" type="4001" element="_dmJDcP87EfCEPJ9c39DCHw" source="_wfhPIP85EfCEPJ9c39DCHw" target="_GC-UEP87EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_dmPKFP87EfCEPJ9c39DCHw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_dmPKFf87EfCEPJ9c39DCHw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_dmPKFv87EfCEPJ9c39DCHw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_dmPKF_87EfCEPJ9c39DCHw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_dmPKGP87EfCEPJ9c39DCHw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_dmPKGf87EfCEPJ9c39DCHw" x="100" y="-48"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_dmPKEf87EfCEPJ9c39DCHw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_dmPKEv87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_dmPKE_87EfCEPJ9c39DCHw" points="[0, 0, -144, 15]$[144, -15, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_dmPxIP87EfCEPJ9c39DCHw" id="(1.0,0.3017241379310345)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_dmPxIf87EfCEPJ9c39DCHw" id="(0.0,0.4945054945054945)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_hPaQMP87EfCEPJ9c39DCHw" type="4001" element="_hPUJkP87EfCEPJ9c39DCHw" source="_wfhPIP85EfCEPJ9c39DCHw" target="_HzAuUP87EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_hPa3QP87EfCEPJ9c39DCHw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hPa3Qf87EfCEPJ9c39DCHw" x="-3" y="-11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_hPa3Qv87EfCEPJ9c39DCHw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hPa3Q_87EfCEPJ9c39DCHw" x="1" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_hPa3RP87EfCEPJ9c39DCHw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hPa3Rf87EfCEPJ9c39DCHw" x="123" y="38"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_hPaQMf87EfCEPJ9c39DCHw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_hPaQMv87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hPaQM_87EfCEPJ9c39DCHw" points="[0, 0, -124, -50]$[124, 50, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hPa3Rv87EfCEPJ9c39DCHw" id="(1.0,0.6896551724137931)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hPa3R_87EfCEPJ9c39DCHw" id="(0.0,0.5232558139534884)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_kC65oP87EfCEPJ9c39DCHw" type="4001" element="_kC0L8P87EfCEPJ9c39DCHw" source="_wfhPIP85EfCEPJ9c39DCHw" target="_O5-xAP87EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_kC65pP87EfCEPJ9c39DCHw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kC65pf87EfCEPJ9c39DCHw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_kC7gsP87EfCEPJ9c39DCHw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kC7gsf87EfCEPJ9c39DCHw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_kC7gsv87EfCEPJ9c39DCHw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kC7gs_87EfCEPJ9c39DCHw" x="108" y="58"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_kC65of87EfCEPJ9c39DCHw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_kC65ov87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_kC65o_87EfCEPJ9c39DCHw" points="[0, 0, 36, 50]$[-36, -50, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_kC7gtP87EfCEPJ9c39DCHw" id="(0.0,0.3879310344827586)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_kC7gtf87EfCEPJ9c39DCHw" id="(1.0,0.660377358490566)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_laNcsP87EfCEPJ9c39DCHw" type="4001" element="_laGvAP87EfCEPJ9c39DCHw" source="_wfhPIP85EfCEPJ9c39DCHw" target="_Spqu0P87EfCEPJ9c39DCHw">
+          <children xmi:type="notation:Node" xmi:id="_laNctP87EfCEPJ9c39DCHw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_laNctf87EfCEPJ9c39DCHw" x="6" y="-5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_laNctv87EfCEPJ9c39DCHw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_laNct_87EfCEPJ9c39DCHw" x="-5" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_laODwP87EfCEPJ9c39DCHw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_laODwf87EfCEPJ9c39DCHw" x="96" y="-33"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_laNcsf87EfCEPJ9c39DCHw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_laNcsv87EfCEPJ9c39DCHw" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_laNcs_87EfCEPJ9c39DCHw" points="[0, 0, 44, -43]$[-44, 43, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_laODwv87EfCEPJ9c39DCHw" id="(0.0,0.7327586206896551)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_laODw_87EfCEPJ9c39DCHw" id="(1.0,0.6176470588235294)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_0ZJokP84EfCEPJ9c39DCHw" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_0ZKPoP84EfCEPJ9c39DCHw"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_wfFxUP85EfCEPJ9c39DCHw" name="Student" outgoingEdges="_alOQIP87EfCEPJ9c39DCHw _dmJDcP87EfCEPJ9c39DCHw _hPUJkP87EfCEPJ9c39DCHw _kC0L8P87EfCEPJ9c39DCHw _laGvAP87EfCEPJ9c39DCHw" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:Actor" href="Use%20Case%20Diagram.uml#_we6yMP85EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:Actor" href="Use%20Case%20Diagram.uml#_we6yMP85EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_wfOUMP85EfCEPJ9c39DCHw" labelSize="9" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/Actor.svg">
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_yQL7gP85EfCEPJ9c39DCHw" name="Register Account" incomingEdges="_alOQIP87EfCEPJ9c39DCHw" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_yQLUcP85EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_yQLUcP85EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_yQNJoP85EfCEPJ9c39DCHw" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_GC5bkP87EfCEPJ9c39DCHw" name="Join Society" incomingEdges="_dmJDcP87EfCEPJ9c39DCHw" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_GC40gP87EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_GC40gP87EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_GC6CoP87EfCEPJ9c39DCHw" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_Hy710P87EfCEPJ9c39DCHw" name="Register Event" incomingEdges="_hPUJkP87EfCEPJ9c39DCHw" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_Hy7OwP87EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_Hy7OwP87EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_Hy8c4P87EfCEPJ9c39DCHw" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_O554gP87EfCEPJ9c39DCHw" name="View Events" incomingEdges="_kC0L8P87EfCEPJ9c39DCHw" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_O55RcP87EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_O55RcP87EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_O56fkP87EfCEPJ9c39DCHw" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_SpmdYP87EfCEPJ9c39DCHw" name="Receive Notifications" incomingEdges="_laGvAP87EfCEPJ9c39DCHw" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_Spl2UP87EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:UseCase" href="Use%20Case%20Diagram.uml#_Spl2UP87EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_SpnEcP87EfCEPJ9c39DCHw" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_alOQIP87EfCEPJ9c39DCHw" sourceNode="_wfFxUP85EfCEPJ9c39DCHw" targetNode="_yQL7gP85EfCEPJ9c39DCHw" beginLabel="+ student 1" endLabel="+ register account 1">
+      <target xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_ak9xcP87EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_ak9xcP87EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_alR6gP87EfCEPJ9c39DCHw" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_alShkP87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_alShkv87EfCEPJ9c39DCHw" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_alShkf87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_dmJDcP87EfCEPJ9c39DCHw" sourceNode="_wfFxUP85EfCEPJ9c39DCHw" targetNode="_GC5bkP87EfCEPJ9c39DCHw" beginLabel="+ student 1" endLabel="+ join society 1">
+      <target xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_dmGnMP87EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_dmGnMP87EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_dmJqgP87EfCEPJ9c39DCHw" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_dmJqgf87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_dmJqg_87EfCEPJ9c39DCHw" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_dmJqgv87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_hPUJkP87EfCEPJ9c39DCHw" sourceNode="_wfFxUP85EfCEPJ9c39DCHw" targetNode="_Hy710P87EfCEPJ9c39DCHw" beginLabel="+ student 1" endLabel="+ register event 1">
+      <target xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_hPQfMP87EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_hPQfMP87EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_hPUJkf87EfCEPJ9c39DCHw" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_hPUJkv87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_hPUJlP87EfCEPJ9c39DCHw" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_hPUJk_87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_kC0L8P87EfCEPJ9c39DCHw" sourceNode="_wfFxUP85EfCEPJ9c39DCHw" targetNode="_O554gP87EfCEPJ9c39DCHw" beginLabel="+ student 1" endLabel="+ view events 1">
+      <target xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_kCxvsP87EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_kCxvsP87EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_kC0zAP87EfCEPJ9c39DCHw" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_kC0zAf87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_kC0zA_87EfCEPJ9c39DCHw" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_kC0zAv87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_laGvAP87EfCEPJ9c39DCHw" sourceNode="_wfFxUP85EfCEPJ9c39DCHw" targetNode="_SpmdYP87EfCEPJ9c39DCHw" beginLabel="+ student 1" endLabel="+ receive notifications 1">
+      <target xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_laDrsP87EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:Association" href="Use%20Case%20Diagram.uml#_laDrsP87EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_laGvAf87EfCEPJ9c39DCHw" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_laGvAv87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_laGvBP87EfCEPJ9c39DCHw" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_laGvA_87EfCEPJ9c39DCHw" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_L_9acP88EfCEPJ9c39DCHw" width="9" height="9" resizeKind="NSEW">
+      <target xmi:type="uml:Comment" href="Use%20Case%20Diagram.uml#_L_8MUP88EfCEPJ9c39DCHw"/>
+      <semanticElements xmi:type="uml:Comment" href="Use%20Case%20Diagram.uml#_L_8MUP88EfCEPJ9c39DCHw"/>
+      <ownedStyle xmi:type="diagram:Note" uid="_L__PoP88EfCEPJ9c39DCHw" labelSize="9" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" color="255,255,204">
+        <description xmi:type="style:NoteDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Comment']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Comment']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_0XnXgP84EfCEPJ9c39DCHw"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer"/>
+    <activatedLayers xmi:type="description_1:AdditionalLayer" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@additionalLayers[name='AppliedStereotypeLayer']"/>
+    <target xmi:type="uml:Model" href="Use%20Case%20Diagram.uml#_0NX2YP84EfCEPJ9c39DCHw"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>

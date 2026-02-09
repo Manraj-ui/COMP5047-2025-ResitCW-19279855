@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="___pnAP_7EfCwcaS1LhCs3Q" name="Class Diagram">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_AEEM8P_8EfCwcaS1LhCs3Q">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Class" xmi:id="_MlRqwP_8EfCwcaS1LhCs3Q" name="Student">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_YmouYP_9EfCwcaS1LhCs3Q" name="studentID"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_gBn5QP_9EfCwcaS1LhCs3Q" name="name"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_lfLHEP_9EfCwcaS1LhCs3Q" name="registerEvent"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_vTGfQP_9EfCwcaS1LhCs3Q" name="registerEvent"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_IvXTsP_9EfCwcaS1LhCs3Q" name="Event">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZxmQMP_-EfCwcaS1LhCs3Q" name="studentID"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_cRXeQP_-EfCwcaS1LhCs3Q" name="title"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_dsaf8P_-EfCwcaS1LhCs3Q" name="date"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_feuLEP_-EfCwcaS1LhCs3Q" name="location"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_g5v-oP_-EfCwcaS1LhCs3Q" name="capacity"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_iGF18P_-EfCwcaS1LhCs3Q" name="Property6"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_jUCPwP_-EfCwcaS1LhCs3Q" name="updateSeats"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_lI_mQP_-EfCwcaS1LhCs3Q" name="cancelEvent"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_K5wusP_9EfCwcaS1LhCs3Q" name="Registration">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_n_pqUP_-EfCwcaS1LhCs3Q" name="registrationID"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_o6bQgP_-EfCwcaS1LhCs3Q" name="registrationDate"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_p3FGAP_-EfCwcaS1LhCs3Q" name="createRegistration"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qoKksP_-EfCwcaS1LhCs3Q" name="cancelRegistration"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_rx0UYP_-EfCwcaS1LhCs3Q" name="confirmRegistration"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_L2O-AP_9EfCwcaS1LhCs3Q" name="Payment">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_x1tJcP_-EfCwcaS1LhCs3Q" name="paymentID"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_y51f8P_-EfCwcaS1LhCs3Q" name="paymentDate"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_z2brEP_-EfCwcaS1LhCs3Q" name="paymentStatus"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_01MZYP_-EfCwcaS1LhCs3Q" name="processPayment"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_1yDqQP_-EfCwcaS1LhCs3Q" name="refundPayment"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_26X9MP_-EfCwcaS1LhCs3Q" name="validatePayment"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_EgRLIP__EfCwcaS1LhCs3Q" client="_MlRqwP_8EfCwcaS1LhCs3Q" supplier="_K5wusP_9EfCwcaS1LhCs3Q"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_F_-DUP__EfCwcaS1LhCs3Q" client="_IvXTsP_9EfCwcaS1LhCs3Q" supplier="_K5wusP_9EfCwcaS1LhCs3Q"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_MWaA8P__EfCwcaS1LhCs3Q" client="_K5wusP_9EfCwcaS1LhCs3Q" supplier="_L2O-AP_9EfCwcaS1LhCs3Q"/>
+  <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_h_svgP_9EfCwcaS1LhCs3Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_h_vLwP_9EfCwcaS1LhCs3Q" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ"/>
+    </eAnnotations>
+    <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+  </profileApplication>
+</uml:Model>

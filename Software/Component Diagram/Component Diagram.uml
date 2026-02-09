@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_sV3g0P_3EfCwcaS1LhCs3Q" name="Component Diagram">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_sbBGkP_3EfCwcaS1LhCs3Q">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Component" xmi:id="_7H2HYP_3EfCwcaS1LhCs3Q" name="Student Service">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_TaqyEP_4EfCwcaS1LhCs3Q" client="_7H2HYP_3EfCwcaS1LhCs3Q" supplier="_-3r2MP_3EfCwcaS1LhCs3Q"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_gH-q0P_7EfCwcaS1LhCs3Q" client="_7H2HYP_3EfCwcaS1LhCs3Q" supplier="_BSZlIP_4EfCwcaS1LhCs3Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_-3r2MP_3EfCwcaS1LhCs3Q" name="Event Service">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_OsRB4P_7EfCwcaS1LhCs3Q" client="_-3r2MP_3EfCwcaS1LhCs3Q _BSZlIP_4EfCwcaS1LhCs3Q" supplier="_C6N3gP_4EfCwcaS1LhCs3Q"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_lhMyQP_7EfCwcaS1LhCs3Q" client="_-3r2MP_3EfCwcaS1LhCs3Q" supplier="__-g7YP_3EfCwcaS1LhCs3Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="__-g7YP_3EfCwcaS1LhCs3Q" name="Notification Service">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_sQ1TAP_7EfCwcaS1LhCs3Q" client="__-g7YP_3EfCwcaS1LhCs3Q" supplier="_C6N3gP_4EfCwcaS1LhCs3Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_BSZlIP_4EfCwcaS1LhCs3Q" name="Authentication Service"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_C6N3gP_4EfCwcaS1LhCs3Q" name="Database"/>
+</uml:Model>
